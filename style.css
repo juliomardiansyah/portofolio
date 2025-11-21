@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #e6e6e6;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: #f6b620;
+  padding: 10px 0;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container ul {
+  display: flex;
+  justify-content: flex-end;
+  gap: 40px;
+  list-style: none;
+  padding-right: 40px;
+}
+
+.nav-container a {
+  text-decoration: none;
+  color: black;
+  position: relative;
+  padding-bottom: 3px;
+}
+
+.nav-container a.active,
+.nav-container a:hover {
+  border-bottom: 2px solid #333;
+}
+
+/* SECTION BASE */
+.section {
+  width: 90%;
+  background: #f7f4f8;
+  margin: 80px auto 80px;
+  padding: 70px 60px;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* HOME */
+.home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home .left h1 {
+  font-size: 32px;
+  margin-bottom: 32px;
+}
+
+.profile-wrapper {
+  display: flex;
+  justify-content: flex-end; /* atur posisi kanan, ubah ke center kalau mau di tengah */
+  margin-bottom: 30px;
+}
+
+.profile {
+  width: 180px;            /* Perbesar ukuran profil */
+  height: 180px;
+  border-radius: 50%;      /* Membuat bulat */
+  object-fit: cover;
+
+  border: 6px solid #f6b620; /* Cincin kuning */
+  padding: 4px;              /* Jarak antara gambar dan cincin */
+  background: white;         /* Membuat cincin terlihat rapi */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* Efek glow agar elegan */
+}
+
+
+.subtitle {
+   .subtitle {
+    margin-bottom: 120px;       
+    font-size: 48px;           
+    font-weight: 700;          
+    font-family: "Poppins", sans-serif;  
+}
+
+}
+
+.right .profile {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* ABOUT */
+.about h2 {
+  font-size: 28px;
+  margin-bottom: 53px;
+}
+
+.about p {
+  max-width: 600px;
+  margin-bottom: 37px;
+  line-height: 30px;
+  font-size: 14px;
+  font-family: "Merriweather", serif;
+}
+
+.icons {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.icons a {
+  width: 45px;
+  height: 45px;
+  border: 1.8px solid #bdbdbd;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.icons a:hover {
+  border-color: #00aaff;
+  transform: translateY(-4px);
+  background: #e8f7ff;
+}
+
+.icons i {
+  width: 22px;
+  height: 22px;
+  color: #333;
+}
+
+
+/* CERTIFICATE */
+.cert h2 {
+  margin-bottom: 20px;
+  text-transform: lowercase;
+}
+
+.cert .card h4 {
+  font-family: "Montserrat", sans-serif;   /* FONT BARU */
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 12px;
+  color: #222;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.card img {
+  width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+.card h4 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #555;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .right {
+    margin-top: 20px;
+  }
+
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar ul {
+    justify-content: center;
+    padding-right: 0;
+  }
+}
